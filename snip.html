@@ -1,0 +1,18 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Frame Copy</title>
+<style>
+:root{color-scheme:light dark}
+body{font:14px system-ui,sans-serif;margin:16px}
+canvas{max-width:100%;cursor:crosshair;display:block;touch-action:none}
+textarea{box-sizing:border-box;width:100%;height:140px;margin:8px 0;font:14px ui-monospace,monospace}
+button{padding:6px 14px;margin-right:6px}
+li{margin:6px 0;word-break:break-all}
+</style>
+<p id="status">Drag a box around the text or link.</p>
+<canvas id="view"></canvas>
+<textarea id="text" placeholder="Text from your selection appears here. You can edit it."></textarea>
+<button id="copy">Copy text</button><button id="ai">Copy for AI</button>
+<ul id="links"></ul>
+<script src="lib/tesseract.min.js"></script>
+<script src="snip.js"></script>

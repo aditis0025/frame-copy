@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Frame Copy",
+  "version": "1.1",
+  "description": "Copy text and links from a paused video.",
+  "permissions": ["activeTab", "storage"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Copy from this frame" },
+  "commands": { "_execute_action": { "suggested_key": { "default": "Alt+Shift+C" } } },
+  "content_security_policy": { "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'" }
+}
